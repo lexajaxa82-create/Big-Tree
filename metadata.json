@@ -1,0 +1,6 @@
+{
+  "name": "BigTree x BSN Johor — Lokasi Strategik",
+  "description": "Laporan ringkasan dan peta interaktif padanan skrin digital luar bangunan BigTree bersama cawangan strategik Bank Simpanan Nasional (BSN) di koridor Johor Bahru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

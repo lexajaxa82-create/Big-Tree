@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="ms"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan Ringkasan Lokasi Strategik — BigTree x BSN Johor</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="36541882d839a0ce===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bsn-teal': '#007A87',
+        'bsn-teal-soft': '#E0F2F4',
+        'bigtree-green': '#00A651',
+        'bigtree-green-soft': '#E6F7EE',
+        'map-canvas': '#F1F5F9',
+        'map-road': '#FFFFFF',
+        'map-highway': '#CBD5E1',
+        'map-park': '#E2F2E9',
+        'map-water': '#DCEEF5',
+        'light-primary': '#005F6A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#007A87',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006D33',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4FFCB',
+        'light-on-secondary-container': '#003917',
+        'light-tertiary': '#38485D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E8F3F5',
+        'light-on-surface-variant': '#3E494A',
+        'light-outline': '#6E797B',
+        'light-outline-variant': '#D9E4E7',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-bsn-teal-soft selection:text-light-primary">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Header Bar (Contextual Report Header matching BigTree x BSN shell) -->
+    <header class="h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-xl flex items-center justify-between gap-gutter-lg shrink-0 sticky top-0 z-30">
+      <div class="flex items-center gap-gutter-md">
+        <a href="../johor-strategic-explorer/JohorStrategicExplorer.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Kembali ke Peta Strategik" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex items-center gap-gutter-xs" aria-hidden="true">
+          <span class="w-3 h-7 rounded-sm bg-bigtree-green inline-block"></span>
+          <span class="w-3 h-7 rounded-sm bg-bsn-teal inline-block"></span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tracking-tight">
+            BigTree <span class="text-light-on-surface-variant font-body">x</span> <span class="text-bsn-teal">BSN</span>
+          </h1>
+          <span class="h-5 w-px bg-light-outline-variant inline-block" aria-hidden="true"></span>
+          <span data-design-text-token="title-sm" class="font-body text-title-sm text-light-on-surface-variant">Laporan Lokasi Strategik Johor</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <span data-design-text-token="label-md" class="px-gutter-md py-1 rounded-full bg-bsn-teal-soft text-light-primary font-body text-label-md">
+          2 Lokasi Dipilih
+        </span>
+        <button id="copy-report-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary-container hover:bg-light-primary text-light-on-primary-container font-body text-label-lg px-gutter-lg py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bsn-teal focus-visible:ring-offset-2 whitespace-nowrap">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">share</span>
+          <span data-design-text-token="label-lg">Kongsi Senarai Pilihan</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Report Container -->
+    <main class="flex-1 w-full max-w-6xl mx-auto px-gutter-xl py-section flex flex-col gap-section">
+
+      <!-- Confirmation Toast (hidden by default) -->
+      <div id="copy-toast" hidden class="px-gutter-lg py-gutter-md rounded-md bg-bigtree-green-soft border border-light-outline-variant text-light-secondary flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md">Pautan laporan strategik Johor berjaya disalin untuk perkongsian bersama pasukan BSN.</span>
+        </div>
+        <button id="dismiss-toast-btn" type="button" aria-label="Tutup notifikasi" class="text-light-secondary hover:text-light-on-secondary-container">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Report Title & Overview -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-md" class="font-body text-label-md text-light-primary uppercase tracking-wider">Ringkasan Eksekutif Koridor Johor Bahru</span>
+        <h2 data-design-text-token="display-lg" class="font-headline text-display-lg text-light-on-surface text-balance">
+          Padanan Skrin Digital BigTree &amp; Cawangan Bank BSN
+        </h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+          Laporan ini menghimpunkan lokasi skrin digital luar bangunan BigTree yang berada pada laluan komuter harian terus ke cawangan Bank Simpanan Nasional (BSN) di Johor Bahru.
+        </p>
+      </section>
+
+      <!-- 3 Executive Summary Cards (Non-Financial) -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Jumlah Skrin Dipilih</span>
+            <span class="w-8 h-8 rounded-full bg-bigtree-green-soft text-light-secondary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">tv_gen</span>
+            </span>
+          </div>
+          <div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">2 Lokasi Utama</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Koridor Tebrau &amp; Tambak Johor</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Cawangan BSN Terhubung</span>
+            <span class="w-8 h-8 rounded-full bg-bsn-teal-soft text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+            </span>
+          </div>
+          <div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface tabular-nums">2 Cawangan Strategik</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">BSN Tebrau &amp; BSN Komtar JBCC</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col justify-between gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Fokus Segmen Audiens</span>
+            <span class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-tertiary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">groups</span>
+            </span>
+          </div>
+          <div>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">3 Segmen Teras</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Penjawat Awam, B40 &amp; Professional</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Detailed Paired Location Cards -->
+      <section class="flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Perincian Lokasi Pilihan</h3>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Disusun mengikut keutamaan laluan cawangan</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+          <!-- Paired Card 1: D'GITAL @ Tebrau -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <div class="h-52 bg-light-surface-container-low relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpbWEHdu4kcjVDEdEDyZWxgv-bSFgyNBaqJxXNToigwjCvBsphTnjK4A2jgABbI5ZKH5cUIVzy4C-zlR6t7ztiPbrvS7NV4wg5UZ0A6pNJQZZKvlaOkSKLmyoNWpt7CfJQXBzV43IPFgZbNz4DuhdIMwkpAjRtl_iPPefqcKqjB31l7lCb4ZYw8S03JHz97EaC0xdnf7EvfXONQKKrHZMZ0WMP3DiaLMApXjfLwkQnM8xgKrg-gFCwFLg" alt="D&#39;GITAL @ Tebrau" class="w-full h-full object-cover" data-stitch-original-src="04f20d57dd3fe110===../../images/billboard_tebrau.jpg">
+            </div>
+            <div class="p-gutter-xl flex-1 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-bigtree-green-soft text-light-secondary font-body text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">alt_route</span>
+                  <span data-design-text-token="label-sm">Laluan Utama Ke Cawangan BSN</span>
+                </span>
+                <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">D&#39;GITAL @ Tebrau</h4>
+              </div>
+
+              <!-- Branch Connection Box -->
+              <div class="bg-bsn-teal-soft border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">account_balance</span>
+                    <span data-design-text-token="title-sm" class="font-body text-title-sm text-light-on-surface">BSN Cawangan Tebrau</span>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">850 m • 2 min</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Laluan utama trafik harian yang bergerak terus ke arah cawangan BSN.
+                </p>
+              </div>
+
+              <!-- Audience & Location Highlights (No Percentages) -->
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="title-sm" class="font-body text-title-sm text-light-on-surface">Target Audience Priorities</span>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                    The location supports the campaign&#39;s target audience priorities through exposure to local communities, women, youth, government servants and working professionals, including local commuters and the business community.
+                  </p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs">
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Local Communities</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Women</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Youth</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Government Servants</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Working Professionals</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Local Commuters</span>
+                    <span data-design-text-token="label-sm" class="px-gutter-sm py-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface-variant text-label-sm">Business Community</span>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <div class="flex items-center gap-gutter-xs text-light-secondary">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Strategic Location &amp; Catchment</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                    Strategically located along Jalan Tebrau near Taman Pelangi. Ideal catchment targeting north-eastern residential suburbs as well as motorists entering JB via NSE.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Paired Card 2: CUBIG @ Johor-Singapore Causeway -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <div class="h-52 bg-light-surface-container-low relative shrink-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxaR5HQ9rL-Jvl4r4z5_ygwkxqCTIxrpbiz3-Whv0PueImsqT_BdBnnYXYATvQxbDYu68tAYrzINjpWFedVIExNZbIAQLAd0JZADqtfElU79HjsYDLVBJpIpnmZr5yO--5BPCeFZZFhxfvwYXuCon3GCkgkMM4JaGvCo3kOmpFzh638zKSZEcSBoV9VbZJesNT4EloOSBrh70RGUIbmXLVPC3SR0XiCGM1lmDtw6mM3c-aPbSiBqxVWBKF" alt="CUBIG @ Johor-Singapore Causeway" class="w-full h-full object-cover" data-stitch-original-src="2771b16285bc5086===../../images/billboard_causeway.jpg">
+            </div>
+            <div class="p-gutter-xl flex-1 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="self-start inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-bigtree-green-soft text-light-secondary font-body text-label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">alt_route</span>
+                  <span data-design-text-token="label-sm">Koridor Rentas Sempadan JB-SG</span>
+                </span>
+                <h4 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">CUBIG @ Johor-Singapore Causeway</h4>
+              </div>
+
+              <!-- Branch Connection Box -->
+              <div class="bg-bsn-teal-soft border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">account_balance</span>
+                    <span data-design-text-token="title-sm" class="font-body text-title-sm text-light-on-surface">BSN Komtar JBCC</span>
+                  </div>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary tabular-nums">1.2 km • 4 min</span>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Titik tumpuan trafik harian komuter Malaysia-Singapura menuju ke pusat bandar Johor Bahru.
+                </p>
+              </div>
+
+              <!-- Audience Segments (No Percentages) -->
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="title-sm" class="font-body text-title-sm text-light-on-surface">Profil Audiens Utama</span>
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-sm">Working Professionals</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-sm">Daily Commuters</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-bigtree-green-soft border border-light-outline-variant text-light-secondary text-label-sm">Malay Community / B40</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-sm">Women</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-sm">Belia</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-bsn-teal-soft border border-light-outline-variant text-light-primary text-label-sm">Government Servant</span>
+                  <span data-design-text-token="label-sm" class="px-gutter-md py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-sm">Lestari / Professional</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Strategic Corridor Comparison Table -->
+      <section class="flex flex-col gap-gutter-md">
+        <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Jadual Padanan Koridor Strategik</h3>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <th class="px-gutter-xl py-gutter-md font-body text-label-md text-light-on-surface-variant">Skrin Digital BigTree</th>
+                <th class="px-gutter-xl py-gutter-md font-body text-label-md text-light-on-surface-variant">Koridor Utama</th>
+                <th class="px-gutter-xl py-gutter-md font-body text-label-md text-light-on-surface-variant">Cawangan BSN Terhubung</th>
+                <th class="px-gutter-xl py-gutter-md font-body text-label-md text-light-on-surface-variant">Jarak &amp; Masa</th>
+                <th class="px-gutter-xl py-gutter-md font-body text-label-md text-light-on-surface-variant">Audiens Dominan</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr>
+                <td class="px-gutter-xl py-gutter-lg font-body text-title-sm text-light-on-surface">D&#39;GITAL @ Tebrau</td>
+                <td class="px-gutter-xl py-gutter-lg font-body text-body-sm text-light-on-surface-variant">Jalan Tebrau (near Taman Pelangi)</td>
+                <td class="px-gutter-xl py-gutter-lg font-body text-body-sm text-light-primary">BSN Cawangan Tebrau</td>
+                <td class="px-gutter-xl py-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums">850 m (2 min)</td>
+                <td class="px-gutter-xl py-gutter-lg font-body text-body-sm text-light-on-surface-variant">Local Communities, Women, Youth, Government Servants, Working Professionals</td>
+              </tr>
+              <tr>
+                <td class="px-gutter-xl py-gutter-lg font-body text-title-sm text-light-on-surface">CUBIG @ Johor-Singapore Causeway</td>
+                <td class="px-gutter-xl py-gutter-lg font-body text-body-sm text-light-on-surface-variant">Tambak Johor</td>
+                <td class="px-gutter-xl py-gutter-lg font-body text-body-sm text-light-primary">BSN Komtar JBCC</td>
+                <td class="px-gutter-xl py-gutter-lg font-mono text-mono-sm text-light-on-surface tabular-nums">1.2 km (4 min)</td>
+                <td class="px-gutter-xl py-gutter-lg font-body text-body-sm text-light-on-surface-variant">Working Professionals, Daily Commuters, Malay Community / B40, Women, Belia, Government Servant, Lestari / Professional</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const copyBtn = document.getElementById("copy-report-btn");
+      const toast = document.getElementById("copy-toast");
+      const dismissBtn = document.getElementById("dismiss-toast-btn");
+
+      copyBtn.addEventListener("click", () => {
+        toast.hidden = false;
+      });
+      dismissBtn.addEventListener("click", () => {
+        toast.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>
